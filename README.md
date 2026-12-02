@@ -47,7 +47,6 @@ https://www.kaggle.com/datasets/misrakahmed/vegetable-image-dataset
 
 ### Archivos del proyecto
 - `PROYECTO_VISION.ipynb`: desarrollo de los retos y experimentos.
-- `Informe_Proyecto_Vision.pdf`: documentación y análisis de resultados.
 - `requirements.txt`: bibliotecas necesarias para ejecutar el proyecto.
 
 ### Ejecución
