@@ -63,4 +63,4 @@ Visión por Computador
 Universidad Politécnica Salesiana
 
 ### Integrantes
-[Escribir nombres de los integrantes]
+Josue Padilla
